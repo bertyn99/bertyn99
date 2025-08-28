@@ -9,7 +9,7 @@ Most of my work focuses on **SaaS platforms**, where I love designing efficient 
 
 🌱 Currently, I’m working on **templates and tools** to speed up SaaS development, while also exploring new ways to integrate **AI and automation** into projects.  
 
-⚡ When I’m not coding, I love experimenting with new stacks, learning about infrastructure, and sharing my indie hacker journey online.  
+🍳 When I’m not coding, you’ll often find me in the kitchen experimenting with new recipes. Cooking, just like coding, is about **creativity, balance, and constant learning**. 
 
 
 ---
